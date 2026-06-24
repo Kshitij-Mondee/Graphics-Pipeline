@@ -1,0 +1,10 @@
+{
+  "active": "dark",
+  "css_var_prefix": "--gp-",
+  "tokens": ["bg", "surface", "ink", "muted", "line", "accent", "accent2", "accent3"],
+  "palettes": {
+    "dark":  {"bg":"#0e1525","surface":"#16203a","ink":"#e8eef9","muted":"#8fa0bc","line":"#2a3550","accent":"#5b9cff","accent2":"#7be0c3","accent3":"#f5c66b"},
+    "light": {"bg":"#ffffff","surface":"#f2f6fe","ink":"#0b1320","muted":"#5a6b85","line":"#d5deec","accent":"#2d6be4","accent2":"#0fb5a0","accent3":"#c98a16"},
+    "client_bold": {"bg":"#0a0a0f","surface":"#1c1c28","ink":"#ffffff","muted":"#a9a9c2","line":"#33334a","accent":"#ff5d73","accent2":"#ffd166","accent3":"#5b9cff"}
+  }
+}

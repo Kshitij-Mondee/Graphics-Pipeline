@@ -1,0 +1,25 @@
+<style>:root{--gp-bg:#0e1525;--gp-surface:#16203a;--gp-ink:#e8eef9;--gp-muted:#8fa0bc;--gp-line:#2a3550;--gp-accent:#5b9cff;--gp-accent2:#7be0c3;--gp-accent3:#f5c66b}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 200" width="760" height="200">
+
+
+<g>
+<line x1="62.0" y1="130.0" x2="698.0" y2="130.0" stroke="var(--gp-ink, #e8eef9)" stroke-width="2" stroke-linecap="round"/>
+<line x1="70.0" y1="130.0" x2="70.0" y2="137.0" stroke="var(--gp-muted, #8fa0bc)" stroke-width="2" stroke-linecap="round"/>
+<text x="70.0" y="158.0" fill="var(--gp-muted, #8fa0bc)" font-size="16" font-weight="400" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, Arial, sans-serif">30</text>
+<line x1="225.0" y1="130.0" x2="225.0" y2="137.0" stroke="var(--gp-muted, #8fa0bc)" stroke-width="2" stroke-linecap="round"/>
+<text x="225.0" y="158.0" fill="var(--gp-muted, #8fa0bc)" font-size="16" font-weight="400" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, Arial, sans-serif">40</text>
+<line x1="380.0" y1="130.0" x2="380.0" y2="137.0" stroke="var(--gp-muted, #8fa0bc)" stroke-width="2" stroke-linecap="round"/>
+<text x="380.0" y="158.0" fill="var(--gp-muted, #8fa0bc)" font-size="16" font-weight="400" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, Arial, sans-serif">50</text>
+<line x1="535.0" y1="130.0" x2="535.0" y2="137.0" stroke="var(--gp-muted, #8fa0bc)" stroke-width="2" stroke-linecap="round"/>
+<text x="535.0" y="158.0" fill="var(--gp-muted, #8fa0bc)" font-size="16" font-weight="400" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, Arial, sans-serif">60</text>
+<line x1="690.0" y1="130.0" x2="690.0" y2="137.0" stroke="var(--gp-muted, #8fa0bc)" stroke-width="2" stroke-linecap="round"/>
+<text x="690.0" y="158.0" fill="var(--gp-muted, #8fa0bc)" font-size="16" font-weight="400" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, Arial, sans-serif">70</text>
+<line x1="256.0" y1="84.0" x2="504.0" y2="84.0" stroke="var(--gp-accent, #5b9cff)" stroke-width="8" stroke-linecap="round"/>
+<line x1="256.0" y1="70.0" x2="256.0" y2="98.0" stroke="var(--gp-accent, #5b9cff)" stroke-width="4" stroke-linecap="round"/>
+<text x="256.0" y="60.0" fill="var(--gp-muted, #8fa0bc)" font-size="15" font-weight="400" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, Arial, sans-serif">42</text>
+<line x1="504.0" y1="70.0" x2="504.0" y2="98.0" stroke="var(--gp-accent, #5b9cff)" stroke-width="4" stroke-linecap="round"/>
+<text x="504.0" y="60.0" fill="var(--gp-muted, #8fa0bc)" font-size="15" font-weight="400" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, Arial, sans-serif">58</text>
+<circle cx="380.0" cy="84.0" r="9.0" fill="var(--gp-accent2, #7be0c3)" stroke="var(--gp-surface, #16203a)" stroke-width="3"/>
+<text x="380.0" y="52.0" fill="var(--gp-ink, #e8eef9)" font-size="17" font-weight="600" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, Arial, sans-serif">x&#772; = 50</text>
+</g>
+</svg>

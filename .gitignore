@@ -1,0 +1,6 @@
+outputs/**/frames/
+outputs/**/*.png
+outputs/**/*.gif
+__pycache__/
+node_modules/
+*.pyc

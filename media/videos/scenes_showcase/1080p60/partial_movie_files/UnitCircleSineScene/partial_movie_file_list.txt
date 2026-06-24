@@ -1,0 +1,7 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/mondee/Desktop/Graphics_Pipeline/media/videos/scenes_showcase/1080p60/partial_movie_files/UnitCircleSineScene/367442690_828558958_223132457.mp4'
+file 'file:C:/Users/mondee/Desktop/Graphics_Pipeline/media/videos/scenes_showcase/1080p60/partial_movie_files/UnitCircleSineScene/3137660911_1531099721_694294044.mp4'
+file 'file:C:/Users/mondee/Desktop/Graphics_Pipeline/media/videos/scenes_showcase/1080p60/partial_movie_files/UnitCircleSineScene/3137660911_2694129162_299609782.mp4'
+file 'file:C:/Users/mondee/Desktop/Graphics_Pipeline/media/videos/scenes_showcase/1080p60/partial_movie_files/UnitCircleSineScene/3137660911_141746084_3811857185.mp4'
+file 'file:C:/Users/mondee/Desktop/Graphics_Pipeline/media/videos/scenes_showcase/1080p60/partial_movie_files/UnitCircleSineScene/3137660911_1551908805_434389959.mp4'
+file 'file:C:/Users/mondee/Desktop/Graphics_Pipeline/media/videos/scenes_showcase/1080p60/partial_movie_files/UnitCircleSineScene/3137660911_1547630461_2256237216.mp4'

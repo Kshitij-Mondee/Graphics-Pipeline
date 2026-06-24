@@ -1,0 +1,11 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/mondee/Desktop/Graphics_Pipeline/media/videos/scenes_showcase/1080p60/partial_movie_files/PythagoreanScene/367442690_2201284875_223132457.mp4'
+file 'file:C:/Users/mondee/Desktop/Graphics_Pipeline/media/videos/scenes_showcase/1080p60/partial_movie_files/PythagoreanScene/3137660911_559122765_639220086.mp4'
+file 'file:C:/Users/mondee/Desktop/Graphics_Pipeline/media/videos/scenes_showcase/1080p60/partial_movie_files/PythagoreanScene/3137660911_4095138941_1822955185.mp4'
+file 'file:C:/Users/mondee/Desktop/Graphics_Pipeline/media/videos/scenes_showcase/1080p60/partial_movie_files/PythagoreanScene/3137660911_2624492838_2735897422.mp4'
+file 'file:C:/Users/mondee/Desktop/Graphics_Pipeline/media/videos/scenes_showcase/1080p60/partial_movie_files/PythagoreanScene/3137660911_3310234046_497761221.mp4'
+file 'file:C:/Users/mondee/Desktop/Graphics_Pipeline/media/videos/scenes_showcase/1080p60/partial_movie_files/PythagoreanScene/3137660911_3061949954_1870935123.mp4'
+file 'file:C:/Users/mondee/Desktop/Graphics_Pipeline/media/videos/scenes_showcase/1080p60/partial_movie_files/PythagoreanScene/3137660911_764492650_3690813312.mp4'
+file 'file:C:/Users/mondee/Desktop/Graphics_Pipeline/media/videos/scenes_showcase/1080p60/partial_movie_files/PythagoreanScene/3137660911_2648853251_3150806860.mp4'
+file 'file:C:/Users/mondee/Desktop/Graphics_Pipeline/media/videos/scenes_showcase/1080p60/partial_movie_files/PythagoreanScene/3137660911_3760672760_2997587295.mp4'
+file 'file:C:/Users/mondee/Desktop/Graphics_Pipeline/media/videos/scenes_showcase/1080p60/partial_movie_files/PythagoreanScene/3137660911_2027242105_3455730683.mp4'

@@ -1,0 +1,4 @@
+{
+  "defaults": { "theme": "dark", "scale": 2, "gif_fps": 18, "gif_width": 720 },
+  "note": "Edit theme in config/theme.json (single source of truth). Run: python pipeline.py doctor"
+}

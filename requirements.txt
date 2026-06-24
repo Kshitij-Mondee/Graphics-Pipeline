@@ -1,0 +1,7 @@
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+pillow>=9
+cairosvg>=2.7
+# Manim is intentionally NOT here: install it separately on your machine.
+# See README -> "What you need to do". (pip install manim)

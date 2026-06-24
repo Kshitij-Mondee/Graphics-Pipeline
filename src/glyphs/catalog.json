@@ -1,0 +1,12 @@
+{
+  "set_id": "graphics_pipeline.glyphs.v1",
+  "rule": "Coded SVG only, token-driven (@token@ -> CSS var), structural, deterministic. Mirrors RedTee glyphs.metadata.json discipline.",
+  "glyphs": {
+    "normal_tail":         {"structural": "one-tailed hypothesis test / p-value region", "params": ["z_crit", "alpha"], "tokens": ["accent", "accent2", "ink", "muted"]},
+    "normal_two_tailed":   {"structural": "two-tailed test, alpha/2 in each tail",       "params": ["z_crit", "alpha"], "tokens": ["accent", "accent2", "ink", "muted"]},
+    "confidence_interval": {"structural": "point estimate + interval on a number line",  "params": ["lo", "hi", "mean", "dom"], "tokens": ["accent", "accent2", "ink", "muted", "surface"]},
+    "number_line":         {"structural": "labelled number line w/ marked value/region", "params": ["mark", "dom", "shade"], "tokens": ["accent", "accent2", "ink", "muted"]},
+    "axes_scatter":        {"structural": "labelled x/y axes + scatter + trend",          "params": [], "tokens": ["accent", "accent2", "ink", "muted", "line"]},
+    "bars":                {"structural": "bar magnitudes w/ baseline + labels",          "params": ["values", "labels"], "tokens": ["accent", "ink", "muted"]}
+  }
+}

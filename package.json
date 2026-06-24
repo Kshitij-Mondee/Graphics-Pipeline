@@ -1,0 +1,7 @@
+{
+  "name": "graphics-pipeline-sketches",
+  "version": "1.0.0",
+  "private": true,
+  "description": "rough.js hand-drawn sketch renderer for the Graphics Pipeline",
+  "dependencies": { "roughjs": "^4.6.6" }
+}

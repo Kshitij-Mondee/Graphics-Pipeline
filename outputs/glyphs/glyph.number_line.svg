@@ -1,0 +1,27 @@
+<style>:root{--gp-bg:#0e1525;--gp-surface:#16203a;--gp-ink:#e8eef9;--gp-muted:#8fa0bc;--gp-line:#2a3550;--gp-accent:#5b9cff;--gp-accent2:#7be0c3;--gp-accent3:#f5c66b}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 170" width="760" height="170">
+
+
+<g>
+<rect x="586.7" y="61.0" width="103.3" height="34.0" fill="var(--gp-accent, #5b9cff)" rx="4" fill-opacity="0.2"/>
+<line x1="60.0" y1="95.0" x2="700.0" y2="95.0" stroke="var(--gp-ink, #e8eef9)" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="710.0,95.0 696.0,88.0 696.0,102.0" fill="var(--gp-ink, #e8eef9)"/>
+<polygon points="50.0,95.0 64.0,88.0 64.0,102.0" fill="var(--gp-ink, #e8eef9)"/>
+<line x1="70.0" y1="88.0" x2="70.0" y2="102.0" stroke="var(--gp-muted, #8fa0bc)" stroke-width="2" stroke-linecap="round"/>
+<text x="70.0" y="125.0" fill="var(--gp-muted, #8fa0bc)" font-size="16" font-weight="400" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, Arial, sans-serif">-3</text>
+<line x1="173.3" y1="88.0" x2="173.3" y2="102.0" stroke="var(--gp-muted, #8fa0bc)" stroke-width="2" stroke-linecap="round"/>
+<text x="173.3" y="125.0" fill="var(--gp-muted, #8fa0bc)" font-size="16" font-weight="400" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, Arial, sans-serif">-2</text>
+<line x1="276.7" y1="88.0" x2="276.7" y2="102.0" stroke="var(--gp-muted, #8fa0bc)" stroke-width="2" stroke-linecap="round"/>
+<text x="276.7" y="125.0" fill="var(--gp-muted, #8fa0bc)" font-size="16" font-weight="400" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, Arial, sans-serif">-1</text>
+<line x1="380.0" y1="88.0" x2="380.0" y2="102.0" stroke="var(--gp-muted, #8fa0bc)" stroke-width="2" stroke-linecap="round"/>
+<text x="380.0" y="125.0" fill="var(--gp-muted, #8fa0bc)" font-size="16" font-weight="400" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, Arial, sans-serif">0</text>
+<line x1="483.3" y1="88.0" x2="483.3" y2="102.0" stroke="var(--gp-muted, #8fa0bc)" stroke-width="2" stroke-linecap="round"/>
+<text x="483.3" y="125.0" fill="var(--gp-muted, #8fa0bc)" font-size="16" font-weight="400" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, Arial, sans-serif">1</text>
+<line x1="586.7" y1="88.0" x2="586.7" y2="102.0" stroke="var(--gp-muted, #8fa0bc)" stroke-width="2" stroke-linecap="round"/>
+<text x="586.7" y="125.0" fill="var(--gp-muted, #8fa0bc)" font-size="16" font-weight="400" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, Arial, sans-serif">2</text>
+<line x1="690.0" y1="88.0" x2="690.0" y2="102.0" stroke="var(--gp-muted, #8fa0bc)" stroke-width="2" stroke-linecap="round"/>
+<text x="690.0" y="125.0" fill="var(--gp-muted, #8fa0bc)" font-size="16" font-weight="400" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, Arial, sans-serif">3</text>
+<circle cx="586.7" cy="95.0" r="8.0" fill="var(--gp-accent2, #7be0c3)" stroke="var(--gp-surface, #16203a)" stroke-width="3"/>
+<text x="586.7" y="75.0" fill="var(--gp-ink, #e8eef9)" font-size="16" font-weight="600" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, Arial, sans-serif">2</text>
+</g>
+</svg>

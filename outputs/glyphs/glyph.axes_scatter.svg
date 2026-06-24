@@ -1,0 +1,32 @@
+<style>:root{--gp-bg:#0e1525;--gp-surface:#16203a;--gp-ink:#e8eef9;--gp-muted:#8fa0bc;--gp-line:#2a3550;--gp-accent:#5b9cff;--gp-accent2:#7be0c3;--gp-accent3:#f5c66b}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" width="520" height="360">
+
+
+<g>
+<line x1="60.0" y1="246.0" x2="490.0" y2="246.0" stroke="var(--gp-line, #2a3550)" stroke-width="1" stroke-opacity="0.7" stroke-linecap="round"/>
+<line x1="146.0" y1="300.0" x2="146.0" y2="30.0" stroke="var(--gp-line, #2a3550)" stroke-width="1" stroke-opacity="0.7" stroke-linecap="round"/>
+<line x1="60.0" y1="192.0" x2="490.0" y2="192.0" stroke="var(--gp-line, #2a3550)" stroke-width="1" stroke-opacity="0.7" stroke-linecap="round"/>
+<line x1="232.0" y1="300.0" x2="232.0" y2="30.0" stroke="var(--gp-line, #2a3550)" stroke-width="1" stroke-opacity="0.7" stroke-linecap="round"/>
+<line x1="60.0" y1="138.0" x2="490.0" y2="138.0" stroke="var(--gp-line, #2a3550)" stroke-width="1" stroke-opacity="0.7" stroke-linecap="round"/>
+<line x1="318.0" y1="300.0" x2="318.0" y2="30.0" stroke="var(--gp-line, #2a3550)" stroke-width="1" stroke-opacity="0.7" stroke-linecap="round"/>
+<line x1="60.0" y1="84.0" x2="490.0" y2="84.0" stroke="var(--gp-line, #2a3550)" stroke-width="1" stroke-opacity="0.7" stroke-linecap="round"/>
+<line x1="404.0" y1="300.0" x2="404.0" y2="30.0" stroke="var(--gp-line, #2a3550)" stroke-width="1" stroke-opacity="0.7" stroke-linecap="round"/>
+<line x1="85.8" y1="267.6" x2="472.8" y2="51.6" stroke="var(--gp-accent2, #7be0c3)" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+<circle cx="111.6" cy="251.4" r="6.0" fill="var(--gp-accent, #5b9cff)"/>
+<circle cx="154.6" cy="219.0" r="6.0" fill="var(--gp-accent, #5b9cff)"/>
+<circle cx="201.9" cy="224.4" r="6.0" fill="var(--gp-accent, #5b9cff)"/>
+<circle cx="236.3" cy="175.8" r="6.0" fill="var(--gp-accent, #5b9cff)"/>
+<circle cx="283.6" cy="165.0" r="6.0" fill="var(--gp-accent, #5b9cff)"/>
+<circle cx="318.0" cy="132.6" r="6.0" fill="var(--gp-accent, #5b9cff)"/>
+<circle cx="356.7" cy="143.4" r="6.0" fill="var(--gp-accent, #5b9cff)"/>
+<circle cx="395.4" cy="100.2" r="6.0" fill="var(--gp-accent, #5b9cff)"/>
+<circle cx="429.8" cy="84.0" r="6.0" fill="var(--gp-accent, #5b9cff)"/>
+<circle cx="459.9" cy="62.4" r="6.0" fill="var(--gp-accent, #5b9cff)"/>
+<line x1="60.0" y1="300.0" x2="494.0" y2="300.0" stroke="var(--gp-ink, #e8eef9)" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="60.0" y1="300.0" x2="60.0" y2="26.0" stroke="var(--gp-ink, #e8eef9)" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="504.0,300.0 492.0,294.0 492.0,306.0" fill="var(--gp-ink, #e8eef9)"/>
+<polygon points="60.0,16.0 54.0,28.0 66.0,28.0" fill="var(--gp-ink, #e8eef9)"/>
+<text x="275.0" y="342.0" fill="var(--gp-muted, #8fa0bc)" font-size="17" font-weight="400" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, Arial, sans-serif">input</text>
+<text x="22" y="165.0" fill="var(--gp-muted, #8fa0bc)" font-size="17" text-anchor="middle" transform="rotate(-90 22 165.0)" font-family="Inter, ui-sans-serif, system-ui, Arial, sans-serif">outcome</text>
+</g>
+</svg>
